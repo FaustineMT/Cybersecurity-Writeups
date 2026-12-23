@@ -1,4 +1,4 @@
-# Mini-Lab Cyber: Network Detection & Forensic Analysis with Wireshark
+# Mini-Lab Cyber: Network Detection and Forensic Analysis with Wireshark
 
 - **Category:** Personal Project (Network Security / Blue Team)
 - **Environment:** Isolated virtual lab (Host-Only network, no internet access)
