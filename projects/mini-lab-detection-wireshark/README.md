@@ -10,7 +10,7 @@ A fully isolated Host-Only network (no NAT, no internet) was deployed to safely 
 - **Target:** Metasploitable2 — `192.168.56.101`
 - **Listening probe:** Wireshark in promiscuous mode on the virtual switch (`vboxnet0`)
 
-## 2. Scenario 1 — Port Scan Detection (Nmap)
+## 2. Port Scan Detection (Nmap)
 A SYN scan was launched against the target to identify open services, then analyzed on the wire.
 - **CLI Command:**
   ```bash
